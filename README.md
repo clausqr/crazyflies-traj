@@ -11,7 +11,9 @@ x, y, z, t, interpolates it linearly and publishes FullState setpoints on
 It starts publishing as soon as it starts (once a subscriber is matched and the
 pad height is known). So take off first and hover, then start the node, and
 land right after: it holds the last setpoint for `hold_s` seconds and then stops
-publishing. It never takes off, lands or arms.
+publishing. It never takes off, lands or arms. Nothing filters its setpoints,
+and a setpoint stops a landing in progress: stop the node (Ctrl-C) before you
+land, then land the vehicle within 2 s.
 
 ## Quickstart
 

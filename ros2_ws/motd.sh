@@ -9,4 +9,4 @@ echo "  ros2 topic list                                                         
 echo "  python3 -m crazyflies_traj.trajectory /traj/square_1m.csv --yaw path               # print setpoints, no ROS"
 echo "  ros2 run crazyflies_traj traj_player --ros-args -p csv_path:=/traj/square_1m.csv -p yaw:=path   # one vehicle"
 echo "  ros2 launch crazyflies_traj fleet.launch.py config:=/traj/fleet.yaml               # one node per vehicle in the yaml"
-echo "  it publishes at once: take off first, land right after"
+echo "  it publishes at once: take off first; Ctrl-C it before you land, then land within 2 s"
